@@ -73,7 +73,7 @@ namespace MiniMarket
             else
             {
                 this.Codigo_dp = Convert.ToInt32(Dgv_principal.CurrentRow.Cells["codigo_dp"].Value);
-                Txt_descripcion_dp.Text = Convert.ToString(Dgv_principal.CurrentRow.Cells["descripcion_dp"].Value);
+                Txt_descripcion_pv.Text = Convert.ToString(Dgv_principal.CurrentRow.Cells["descripcion_dp"].Value);
             }
         }
 
@@ -86,7 +86,7 @@ namespace MiniMarket
 
         private void Btn_guardar_Click(object sender, EventArgs e)
         {
-            if (Txt_descripcion_dp.Text == String.Empty)
+            if (Txt_descripcion_pv.Text == String.Empty)
             {
                 MessageBox.Show("Faltan registrar Datos (*)",
                     "Aviso del Sistema",
@@ -98,7 +98,7 @@ namespace MiniMarket
                 E_Departamento oDp = new E_Departamento();
                 string Rpta = "";
                 oDp.Codigo_dp = this.Codigo_dp;
-                oDp.Descripcion_dp = Txt_descripcion_dp.Text.Trim();
+                oDp.Descripcion_dp = Txt_descripcion_pv.Text.Trim();
                 Rpta = N_Departamento.Guardar_dp(EstadGuardar, oDp);
                 if (Rpta == "Ok")
                 {
@@ -111,8 +111,8 @@ namespace MiniMarket
                     EstadGuardar = 0;
                     this.Estado_BotonPrin(true);
                     this.Estado_Procesos(false);
-                    Txt_descripcion_dp.Text = "";
-                    Txt_descripcion_dp.ReadOnly = true;
+                    Txt_descripcion_pv.Text = "";
+                    Txt_descripcion_pv.ReadOnly = true;
                     Tbp_principal.SelectedIndex = 0;
                     this.Codigo_dp = 0;
 
@@ -129,10 +129,10 @@ namespace MiniMarket
             EstadGuardar = 1;
             this.Estado_BotonPrin(false);
             this.Estado_Procesos(true);
-            Txt_descripcion_dp.Text = "";
-            Txt_descripcion_dp.ReadOnly = false;
+            Txt_descripcion_pv.Text = "";
+            Txt_descripcion_pv.ReadOnly = false;
             Tbp_principal.SelectedIndex = 1;
-            Txt_descripcion_dp.Focus();
+            Txt_descripcion_pv.Focus();
         }
 
         private void Btn_actualizar_Click(object sender, EventArgs e)
@@ -143,16 +143,16 @@ namespace MiniMarket
             this.Estado_Procesos(true);
             this.Selec_iten();
             Tbp_principal.SelectedIndex = 1;
-            Txt_descripcion_dp.ReadOnly = false;
-            Txt_descripcion_dp.Focus();
+            Txt_descripcion_pv.ReadOnly = false;
+            Txt_descripcion_pv.Focus();
         }
 
         private void Btn_cancelar_Click(object sender, EventArgs e)
         {
             EstadGuardar = 0;
             this.Codigo_dp = 0;
-            Txt_descripcion_dp.Text = "";
-            Txt_descripcion_dp.ReadOnly = true;
+            Txt_descripcion_pv.Text = "";
+            Txt_descripcion_pv.ReadOnly = true;
             this.Estado_BotonPrin(true);
             this.Estado_Procesos(false);
             Tbp_principal.SelectedIndex = 0;
@@ -230,6 +230,14 @@ namespace MiniMarket
             this.Close();
         }
 
-        
+        private void Btn_lupa1_Click(object sender, EventArgs e)
+        {
+            Pnl_Listado_dp.Visible = true;
+        }
+
+        private void Btn_retornar1_Click(object sender, EventArgs e)
+        {
+            Pnl_Listado_dp.Visible = false;
+        }
     }
 }

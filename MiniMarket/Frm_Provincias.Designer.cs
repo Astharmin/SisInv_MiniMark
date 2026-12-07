@@ -32,6 +32,8 @@
             this.components = new System.ComponentModel.Container();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Frm_Provincias));
             this.Tbp_principal = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
@@ -40,10 +42,20 @@
             this.Txt_buscar = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.Pnl_Listado_dp = new System.Windows.Forms.Panel();
+            this.Txt_buscar1 = new System.Windows.Forms.TextBox();
+            this.label9 = new System.Windows.Forms.Label();
+            this.Btn_buscar1 = new System.Windows.Forms.Button();
+            this.Btn_retornar1 = new System.Windows.Forms.Button();
+            this.label8 = new System.Windows.Forms.Label();
+            this.Dgv_Departamentos = new System.Windows.Forms.DataGridView();
+            this.Btn_lupa1 = new System.Windows.Forms.Button();
+            this.Txt_descripcion_dp = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
             this.Btn_retornar = new System.Windows.Forms.Button();
             this.Btn_cancelar = new System.Windows.Forms.Button();
             this.Btn_guardar = new System.Windows.Forms.Button();
-            this.Txt_descripcion_dp = new System.Windows.Forms.TextBox();
+            this.Txt_descripcion_pv = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
             this.Btn_nuevo = new System.Windows.Forms.Button();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
@@ -55,6 +67,8 @@
             this.tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.Dgv_principal)).BeginInit();
             this.tabPage2.SuspendLayout();
+            this.Pnl_Listado_dp.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.Dgv_Departamentos)).BeginInit();
             this.SuspendLayout();
             // 
             // Tbp_principal
@@ -139,10 +153,14 @@
             // 
             // tabPage2
             // 
+            this.tabPage2.Controls.Add(this.Pnl_Listado_dp);
+            this.tabPage2.Controls.Add(this.Btn_lupa1);
+            this.tabPage2.Controls.Add(this.Txt_descripcion_dp);
+            this.tabPage2.Controls.Add(this.label3);
             this.tabPage2.Controls.Add(this.Btn_retornar);
             this.tabPage2.Controls.Add(this.Btn_cancelar);
             this.tabPage2.Controls.Add(this.Btn_guardar);
-            this.tabPage2.Controls.Add(this.Txt_descripcion_dp);
+            this.tabPage2.Controls.Add(this.Txt_descripcion_pv);
             this.tabPage2.Controls.Add(this.label2);
             this.tabPage2.Location = new System.Drawing.Point(4, 22);
             this.tabPage2.Name = "tabPage2";
@@ -152,12 +170,126 @@
             this.tabPage2.Text = "Mantenimiento";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
+            // Pnl_Listado_dp
+            // 
+            this.Pnl_Listado_dp.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.Pnl_Listado_dp.Controls.Add(this.Txt_buscar1);
+            this.Pnl_Listado_dp.Controls.Add(this.label9);
+            this.Pnl_Listado_dp.Controls.Add(this.Btn_buscar1);
+            this.Pnl_Listado_dp.Controls.Add(this.Btn_retornar1);
+            this.Pnl_Listado_dp.Controls.Add(this.label8);
+            this.Pnl_Listado_dp.Controls.Add(this.Dgv_Departamentos);
+            this.Pnl_Listado_dp.Location = new System.Drawing.Point(293, 39);
+            this.Pnl_Listado_dp.Name = "Pnl_Listado_dp";
+            this.Pnl_Listado_dp.Size = new System.Drawing.Size(227, 195);
+            this.Pnl_Listado_dp.TabIndex = 19;
+            this.Pnl_Listado_dp.Visible = false;
+            // 
+            // Txt_buscar1
+            // 
+            this.Txt_buscar1.Location = new System.Drawing.Point(46, 32);
+            this.Txt_buscar1.Name = "Txt_buscar1";
+            this.Txt_buscar1.ReadOnly = true;
+            this.Txt_buscar1.Size = new System.Drawing.Size(97, 20);
+            this.Txt_buscar1.TabIndex = 13;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(4, 39);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(43, 13);
+            this.label9.TabIndex = 12;
+            this.label9.Text = "Buscar:";
+            // 
+            // Btn_buscar1
+            // 
+            this.Btn_buscar1.Location = new System.Drawing.Point(149, 32);
+            this.Btn_buscar1.Name = "Btn_buscar1";
+            this.Btn_buscar1.Size = new System.Drawing.Size(35, 20);
+            this.Btn_buscar1.TabIndex = 11;
+            this.Btn_buscar1.Text = ":::";
+            this.Btn_buscar1.UseVisualStyleBackColor = true;
+            // 
+            // Btn_retornar1
+            // 
+            this.Btn_retornar1.Location = new System.Drawing.Point(184, 32);
+            this.Btn_retornar1.Name = "Btn_retornar1";
+            this.Btn_retornar1.Size = new System.Drawing.Size(35, 20);
+            this.Btn_retornar1.TabIndex = 10;
+            this.Btn_retornar1.Text = "<";
+            this.Btn_retornar1.UseVisualStyleBackColor = true;
+            this.Btn_retornar1.Click += new System.EventHandler(this.Btn_retornar1_Click);
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Location = new System.Drawing.Point(3, 3);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(195, 13);
+            this.label8.TabIndex = 9;
+            this.label8.Text = "LISTADO DE DEPARTAMENTOS";
+            // 
+            // Dgv_Departamentos
+            // 
+            this.Dgv_Departamentos.AllowUserToAddRows = false;
+            this.Dgv_Departamentos.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.PowderBlue;
+            this.Dgv_Departamentos.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.Dgv_Departamentos.BackgroundColor = System.Drawing.SystemColors.ScrollBar;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            dataGridViewCellStyle4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.Dgv_Departamentos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            this.Dgv_Departamentos.ColumnHeadersHeight = 35;
+            this.Dgv_Departamentos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            this.Dgv_Departamentos.EnableHeadersVisualStyles = false;
+            this.Dgv_Departamentos.Location = new System.Drawing.Point(7, 65);
+            this.Dgv_Departamentos.Name = "Dgv_Departamentos";
+            this.Dgv_Departamentos.ReadOnly = true;
+            this.Dgv_Departamentos.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.Dgv_Departamentos.Size = new System.Drawing.Size(212, 124);
+            this.Dgv_Departamentos.TabIndex = 8;
+            // 
+            // Btn_lupa1
+            // 
+            this.Btn_lupa1.Location = new System.Drawing.Point(318, 61);
+            this.Btn_lupa1.Name = "Btn_lupa1";
+            this.Btn_lupa1.Size = new System.Drawing.Size(35, 20);
+            this.Btn_lupa1.TabIndex = 10;
+            this.Btn_lupa1.Text = ":::";
+            this.Btn_lupa1.UseVisualStyleBackColor = true;
+            this.Btn_lupa1.Click += new System.EventHandler(this.Btn_lupa1_Click);
+            // 
+            // Txt_descripcion_dp
+            // 
+            this.Txt_descripcion_dp.Location = new System.Drawing.Point(109, 62);
+            this.Txt_descripcion_dp.MaxLength = 40;
+            this.Txt_descripcion_dp.Name = "Txt_descripcion_dp";
+            this.Txt_descripcion_dp.ReadOnly = true;
+            this.Txt_descripcion_dp.Size = new System.Drawing.Size(203, 20);
+            this.Txt_descripcion_dp.TabIndex = 9;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(8, 68);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(95, 13);
+            this.label3.TabIndex = 8;
+            this.label3.Text = "Departamentos: (*)";
+            // 
             // Btn_retornar
             // 
             this.Btn_retornar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.Btn_retornar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.Btn_retornar.ForeColor = System.Drawing.Color.Black;
-            this.Btn_retornar.Location = new System.Drawing.Point(298, 109);
+            this.Btn_retornar.Location = new System.Drawing.Point(268, 131);
             this.Btn_retornar.Name = "Btn_retornar";
             this.Btn_retornar.Size = new System.Drawing.Size(75, 23);
             this.Btn_retornar.TabIndex = 4;
@@ -171,7 +303,7 @@
             this.Btn_cancelar.BackColor = System.Drawing.Color.LightBlue;
             this.Btn_cancelar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.Btn_cancelar.ForeColor = System.Drawing.Color.White;
-            this.Btn_cancelar.Location = new System.Drawing.Point(217, 109);
+            this.Btn_cancelar.Location = new System.Drawing.Point(187, 131);
             this.Btn_cancelar.Name = "Btn_cancelar";
             this.Btn_cancelar.Size = new System.Drawing.Size(75, 23);
             this.Btn_cancelar.TabIndex = 3;
@@ -185,7 +317,7 @@
             this.Btn_guardar.BackColor = System.Drawing.Color.LightBlue;
             this.Btn_guardar.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.Btn_guardar.ForeColor = System.Drawing.Color.White;
-            this.Btn_guardar.Location = new System.Drawing.Point(136, 109);
+            this.Btn_guardar.Location = new System.Drawing.Point(106, 131);
             this.Btn_guardar.Name = "Btn_guardar";
             this.Btn_guardar.Size = new System.Drawing.Size(75, 23);
             this.Btn_guardar.TabIndex = 2;
@@ -194,23 +326,23 @@
             this.Btn_guardar.Visible = false;
             this.Btn_guardar.Click += new System.EventHandler(this.Btn_guardar_Click);
             // 
-            // Txt_descripcion_dp
+            // Txt_descripcion_pv
             // 
-            this.Txt_descripcion_dp.Location = new System.Drawing.Point(114, 83);
-            this.Txt_descripcion_dp.MaxLength = 100;
-            this.Txt_descripcion_dp.Name = "Txt_descripcion_dp";
-            this.Txt_descripcion_dp.ReadOnly = true;
-            this.Txt_descripcion_dp.Size = new System.Drawing.Size(203, 20);
-            this.Txt_descripcion_dp.TabIndex = 1;
+            this.Txt_descripcion_pv.Location = new System.Drawing.Point(109, 88);
+            this.Txt_descripcion_pv.MaxLength = 100;
+            this.Txt_descripcion_pv.Name = "Txt_descripcion_pv";
+            this.Txt_descripcion_pv.ReadOnly = true;
+            this.Txt_descripcion_pv.Size = new System.Drawing.Size(203, 20);
+            this.Txt_descripcion_pv.TabIndex = 1;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(27, 90);
+            this.label2.Location = new System.Drawing.Point(31, 91);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(90, 13);
+            this.label2.Size = new System.Drawing.Size(72, 13);
             this.label2.TabIndex = 0;
-            this.label2.Text = "Departamento: (*)";
+            this.label2.Text = "Provincias: (*)";
             // 
             // Btn_nuevo
             // 
@@ -318,6 +450,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.Dgv_principal)).EndInit();
             this.tabPage2.ResumeLayout(false);
             this.tabPage2.PerformLayout();
+            this.Pnl_Listado_dp.ResumeLayout(false);
+            this.Pnl_Listado_dp.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.Dgv_Departamentos)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -336,11 +471,21 @@
         private System.Windows.Forms.Button Btn_buscar;
         private System.Windows.Forms.TextBox Txt_buscar;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.TextBox Txt_descripcion_dp;
+        private System.Windows.Forms.TextBox Txt_descripcion_pv;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Button Btn_cancelar;
         private System.Windows.Forms.Button Btn_guardar;
         private System.Windows.Forms.Button Btn_retornar;
         private System.Windows.Forms.ImageList imageList1;
+        private System.Windows.Forms.Button Btn_lupa1;
+        private System.Windows.Forms.TextBox Txt_descripcion_dp;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Panel Pnl_Listado_dp;
+        private System.Windows.Forms.TextBox Txt_buscar1;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Button Btn_buscar1;
+        private System.Windows.Forms.Button Btn_retornar1;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.DataGridView Dgv_Departamentos;
     }
 }

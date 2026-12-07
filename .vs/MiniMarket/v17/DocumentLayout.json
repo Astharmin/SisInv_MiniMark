@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\minimarket\\frm_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|solutionrelative:minimarket\\frm_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|d:\\github\\proyectosc#\\sisinv_minimark\\minimarket\\frm_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|solutionrelative:minimarket\\frm_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|d:\\github\\proyectosc#\\sisinv_minimark\\minimarket\\frm_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|solutionrelative:minimarket\\frm_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|d:\\github\\proyectosc#\\sisinv_minimark\\minimarket\\frm_provincias.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F665D3B-6CB7-4305-B0C3-46A585EDCD7A}|MiniMarket\\MiniMarket.Presentacion.csproj|solutionrelative:minimarket\\frm_provincias.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,19 +35,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Frm_Provincias.cs",
-              "DocumentMoniker": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.cs",
-              "RelativeDocumentMoniker": "MiniMarket\\Frm_Provincias.cs",
-              "ToolTip": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.cs",
-              "RelativeToolTip": "MiniMarket\\Frm_Provincias.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T19:07:31.113Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Frm_Provincias.cs [Dise\u00F1o]",
               "DocumentMoniker": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.cs",
               "RelativeDocumentMoniker": "MiniMarket\\Frm_Provincias.cs",
@@ -52,6 +43,32 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T19:07:27.401Z",
               "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_Provincias.Designer.cs",
+              "DocumentMoniker": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.Designer.cs",
+              "RelativeDocumentMoniker": "MiniMarket\\Frm_Provincias.Designer.cs",
+              "ToolTip": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.Designer.cs",
+              "RelativeToolTip": "MiniMarket\\Frm_Provincias.Designer.cs",
+              "ViewState": "AgIAAGoBAAAAAAAAAAAqwOYBAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:57:32.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Frm_Provincias.cs",
+              "DocumentMoniker": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.cs",
+              "RelativeDocumentMoniker": "MiniMarket\\Frm_Provincias.cs",
+              "ToolTip": "D:\\GitHub\\ProyectosC#\\SisInv_MiniMark\\MiniMarket\\Frm_Provincias.cs",
+              "RelativeToolTip": "MiniMarket\\Frm_Provincias.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAkwOYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T20:55:30.934Z",
+              "EditorCaption": ""
             }
           ]
         }

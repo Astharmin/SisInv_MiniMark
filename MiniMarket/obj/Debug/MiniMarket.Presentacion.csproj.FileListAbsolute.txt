@@ -391,3 +391,4 @@ D:\GitHub\ProyectosC#\SisInv_MiniMark\MiniMarket\obj\Debug\MiniMarket.Frm_Rubros
 D:\GitHub\ProyectosC#\SisInv_MiniMark\MiniMarket\obj\Debug\MiniMarket.Reportes.Frm_Rpt_Rubros.resources
 D:\GitHub\ProyectosC#\SisInv_MiniMark\MiniMarket\obj\Debug\MiniMarket.Frm_Departamento.resources
 D:\GitHub\ProyectosC#\SisInv_MiniMark\MiniMarket\obj\Debug\MiniMarket.Reportes.Frm_Rpt_Departamentos.resources
+D:\GitHub\ProyectosC#\SisInv_MiniMark\MiniMarket\obj\Debug\MiniMarket.Frm_Provincias.resources
