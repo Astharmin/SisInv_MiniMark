@@ -70,6 +70,12 @@
     <Compile Include="Frm_Almacenes.Designer.cs">
       <DependentUpon>Frm_Almacenes.cs</DependentUpon>
     </Compile>
+    <Compile Include="Frm_Provincias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Provincias.Designer.cs">
+      <DependentUpon>Frm_Provincias.cs</DependentUpon>
+    </Compile>
     <Compile Include="Frm_Departamento.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -155,6 +161,9 @@
     <Compile Include="SqlServerTypes\Loader.cs" />
     <EmbeddedResource Include="Frm_Almacenes.resx">
       <DependentUpon>Frm_Almacenes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Provincias.resx">
+      <DependentUpon>Frm_Provincias.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Frm_Departamento.resx">
       <DependentUpon>Frm_Departamento.cs</DependentUpon>
